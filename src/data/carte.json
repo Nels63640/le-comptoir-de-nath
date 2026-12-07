@@ -570,13 +570,13 @@
         },
         {
           "name": "Grand Verre Vin rouge / rosé / blanc",
-          "price": "2",
+          "price": "3",
           "desc": "Vin supérieur"
         },
         {
           "name": "Vin Moelleux ",
           "desc": "Blanc",
-          "price": "2"
+          "price": "3"
         }
       ]
     },
@@ -614,6 +614,28 @@
           "name": "Muscat",
           "desc": "",
           "price": "3,00"
+        }
+      ]
+    },
+    {
+      "group": "Boissons",
+      "title": "Vins ",
+      "subtitle": "75 cl",
+      "items": [
+        {
+          "name": "Vins rouge",
+          "desc": "Les Fourquières côte du Rhône",
+          "price": "18"
+        },
+        {
+          "name": "Vins Rosé",
+          "price": "16",
+          "desc": "Grenache"
+        },
+        {
+          "name": "Vins Blanc sec",
+          "desc": "Chardonnay",
+          "price": "16"
         }
       ]
     }
