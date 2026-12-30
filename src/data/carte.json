@@ -84,7 +84,7 @@
         {
           "name": "La Forestière",
           "desc": "Oignon, persillade, lardon fumé, champignon de Paris, crème",
-          "price": "10"
+          "price": "11"
         },
         {
           "name": "La Norvégienne",
@@ -534,7 +534,7 @@
         {
           "name": "Menthe-Pastillé",
           "desc": "2cl",
-          "price": "3.00"
+          "price": "4.50"
         }
       ]
     },
